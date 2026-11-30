@@ -1,0 +1,212 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Almacen\\Almacen\\almacen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|d:\\almacen\\almacen\\almacen\\almacen\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|solutionrelative:almacen\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|d:\\almacen\\almacen\\almacen\\almacen\\anadirproductowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|solutionrelative:almacen\\anadirproductowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|d:\\almacen\\almacen\\almacen\\almacen\\anadirproductowindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|solutionrelative:almacen\\anadirproductowindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|d:\\almacen\\almacen\\almacen\\almacen\\views\\pedidosview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|solutionrelative:almacen\\views\\pedidosview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|d:\\almacen\\almacen\\almacen\\almacen\\views\\inventarioview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|solutionrelative:almacen\\views\\inventarioview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|d:\\almacen\\almacen\\almacen\\almacen\\views\\inventarioview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|solutionrelative:almacen\\views\\inventarioview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|d:\\almacen\\almacen\\almacen\\almacen\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|solutionrelative:almacen\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|d:\\almacen\\almacen\\almacen\\almacen\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38CA7371-84EE-414D-9702-8A5F62BB68DF}|almacen\\almacen.csproj|solutionrelative:almacen\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AnadirProductoWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Almacen\\Almacen\\almacen\\almacen\\AnadirProductoWindow.xaml.cs",
+              "RelativeDocumentMoniker": "almacen\\AnadirProductoWindow.xaml.cs",
+              "ToolTip": "D:\\Almacen\\Almacen\\almacen\\almacen\\AnadirProductoWindow.xaml.cs",
+              "RelativeToolTip": "almacen\\AnadirProductoWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T16:51:55.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnadirProductoWindow.xaml",
+              "DocumentMoniker": "D:\\Almacen\\Almacen\\almacen\\almacen\\AnadirProductoWindow.xaml",
+              "RelativeDocumentMoniker": "almacen\\AnadirProductoWindow.xaml",
+              "ToolTip": "D:\\Almacen\\Almacen\\almacen\\almacen\\AnadirProductoWindow.xaml",
+              "RelativeToolTip": "almacen\\AnadirProductoWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T16:50:51.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PedidosView.xaml",
+              "DocumentMoniker": "D:\\Almacen\\Almacen\\almacen\\almacen\\Views\\PedidosView.xaml",
+              "RelativeDocumentMoniker": "almacen\\Views\\PedidosView.xaml",
+              "ToolTip": "D:\\Almacen\\Almacen\\almacen\\almacen\\Views\\PedidosView.xaml",
+              "RelativeToolTip": "almacen\\Views\\PedidosView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T16:49:46.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InventarioView.xaml.cs",
+              "DocumentMoniker": "D:\\Almacen\\Almacen\\almacen\\almacen\\Views\\InventarioView.xaml.cs",
+              "RelativeDocumentMoniker": "almacen\\Views\\InventarioView.xaml.cs",
+              "ToolTip": "D:\\Almacen\\Almacen\\almacen\\almacen\\Views\\InventarioView.xaml.cs",
+              "RelativeToolTip": "almacen\\Views\\InventarioView.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T16:48:44.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InventarioView.xaml",
+              "DocumentMoniker": "D:\\Almacen\\Almacen\\almacen\\almacen\\Views\\InventarioView.xaml",
+              "RelativeDocumentMoniker": "almacen\\Views\\InventarioView.xaml",
+              "ToolTip": "D:\\Almacen\\Almacen\\almacen\\almacen\\Views\\InventarioView.xaml",
+              "RelativeToolTip": "almacen\\Views\\InventarioView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T16:47:57.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "D:\\Almacen\\Almacen\\almacen\\almacen\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "almacen\\Models\\Producto.cs",
+              "ToolTip": "D:\\Almacen\\Almacen\\almacen\\almacen\\Models\\Producto.cs",
+              "RelativeToolTip": "almacen\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T16:44:37.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Almacen\\Almacen\\almacen\\almacen\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "almacen\\MainWindow.xaml",
+              "ToolTip": "D:\\Almacen\\Almacen\\almacen\\almacen\\MainWindow.xaml",
+              "RelativeToolTip": "almacen\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T16:43:42.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Almacen\\Almacen\\almacen\\almacen\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "almacen\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Almacen\\Almacen\\almacen\\almacen\\MainWindow.xaml.cs",
+              "RelativeToolTip": "almacen\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T16:43:39.966Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 462,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 483,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
