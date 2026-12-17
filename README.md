@@ -3,4 +3,4 @@
 
 ## Procedimientos
 
-[Procedimiento]()
+[Procedimiento](docs/procedimiento.md)
